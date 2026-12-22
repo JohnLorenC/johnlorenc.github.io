@@ -6,6 +6,7 @@
 <meta name="description" content="Digital imaging and photography portfolio of John Loren Chapman.">
 <meta name="theme-color" content="#f6f4ef">
 <title>Digital Imaging | John Loren Chapman</title>
+<link rel="stylesheet" href="comparison.css">
 <style>
 :root{color-scheme:light;--paper:#f6f4ef;--surface:#fffdfa;--ink:#1b252c;--muted:#5b656a;--line:#d8dcd6;--green:#24594e;--navy:#172c34;--max:1140px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:-.012em}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid #a0802d;outline-offset:5px;border-radius:4px}
@@ -26,6 +27,36 @@ dialog{border:0;padding:0;max-width:min(94vw,1150px);max-height:94vh;border-radi
 <header><a class="wordmark" href="./">JOHN LOREN <span>CHAPMAN</span></a><nav aria-label="Main navigation"><a href="./#work">Projects</a><a href="imaging.html" aria-current="page">Digital imaging</a><a href="./#about">About</a><a href="./#contact">Contact</a><a href="https://github.com/JohnLorenC">GitHub ↗</a></nav></header>
 <main id="main">
 <section class="intro" aria-labelledby="intro-title"><a class="back" href="./#creative">← Back to portfolio</a><h1 id="intro-title">Digital imaging</h1><p>Personal work exploring photography, composition, color, lighting, and visual storytelling.</p></section>
+<section class="work-section editing-project" id="editing" aria-labelledby="coastal-motion-title">
+  <div class="section-head"><h2 id="coastal-motion-title">Coastal motion</h2><p>4K footage &middot; 60 fps &middot; FilmCraft</p></div>
+  <p class="project-summary">A color grading study using my original coastal footage. I adjusted tonal balance and highlights, then selectively shifted the ocean and sky toward teal while retaining the warm texture of the rocks.</p>
+  <div class="compare-player" id="compare-player">
+    <div class="compare-stage" id="compare-stage" aria-label="Original and color-graded coastal footage; drag horizontally to compare">
+      <div class="compare-media">
+        <img src="media/coastal-motion-poster.jpg" width="1280" height="720" alt="Color-graded coastal footage with turquoise water, white waves and warm rocks">
+        <video id="compare-graded" data-src="media/coastal-motion-graded.mp4" preload="none" muted playsinline aria-label="Color-graded 4K video"></video>
+      </div>
+      <div class="compare-media compare-before">
+        <img src="media/coastal-motion-before.jpg" width="1280" height="720" alt="Original coastal footage with neutral rock tones and blue ocean">
+        <video id="compare-original" data-src="media/coastal-motion-original.mp4" preload="none" muted playsinline aria-label="Original 4K video"></video>
+      </div>
+      <span class="compare-label before">Original</span><span class="compare-label after">Color graded</span>
+      <div class="wipe-line" aria-hidden="true"><span class="wipe-handle">&#8249; &#8250;</span></div>
+    </div>
+    <div class="compare-controls">
+      <div class="compare-transport">
+        <button type="button" class="play-button" id="compare-play" aria-label="Play synchronized 4K videos">Play 4K</button>
+        <input id="compare-seek" type="range" min="0" max="15.6" step="0.05" value="0" disabled aria-label="Video playback position">
+        <span id="compare-time" class="compare-time">0:00 / 0:15</span>
+        <button type="button" id="compare-mute" aria-pressed="false" disabled>Sound off</button>
+        <button type="button" id="compare-full">Fullscreen</button>
+      </div>
+      <div class="wipe-controls"><span>More graded</span><input id="compare-wipe" type="range" min="0" max="100" step="1" value="50" aria-label="Before and after divider"><span>More original</span></div>
+      <p id="compare-status" class="compare-status" role="status">Drag the divider to compare the stills. Press Play 4K to compare both videos in motion.</p>
+    </div>
+  </div>
+  <div class="compare-project-details"><p><strong>Workflow:</strong> Basic color correction, highlight control, selective HSL grading and matched 4K exports (3840 &times; 2160, H.264, 60 fps).</p><div class="compare-file-links"><a href="media/coastal-motion-original.mp4">Original 4K</a><a href="media/coastal-motion-graded.mp4">Graded 4K</a></div></div>
+</section>
 <p id="empty" class="empty" role="status">My photo collection is being added.</p>
 <section class="work-section" hidden aria-labelledby="details-title"><div class="section-head"><h2 id="details-title">Everyday details</h2><p>Portraits &amp; still life</p></div>
 <div class="gallery">
@@ -37,7 +68,6 @@ dialog{border:0;padding:0;max-width:min(94vw,1150px);max-height:94vh;border-radi
 <figure class="photo coast-wide" hidden><a href="coastal-portrait.jpg" aria-label="Enlarge coastal portrait"><img src="coastal-portrait.jpg" width="1800" height="959" alt="Seated figure near a chain-link fence overlooking the blue ocean"></a><figcaption><span class="photo-type">Environmental portrait</span><h3>By the coast</h3><p>A wide composition using the shoreline, negative space, and the contrast between warm sand and cool blue water.</p></figcaption></figure>
 <figure class="photo coast-tall" hidden><a href="coastal-action.jpg" aria-label="Enlarge action portrait"><img src="coastal-action.jpg" width="1091" height="1800" alt="Figure in a dynamic pose against the ocean and blue sky"></a><figcaption><span class="photo-type">Action portrait</span><h3>In motion</h3><p>Form, silhouette, and directional shadows in a dynamic coastal composition.</p></figcaption></figure>
 </div></section>
-<section class="editing" id="editing"><h2>Image editing studies</h2><p>Before-and-after projects will document my retouching, color grading, compositing, and visual editing process as I develop the collection.</p></section>
 </main>
 <footer><span>© 2026 John Loren Chapman</span><div class="contact-links"><a href="mailto:jlchapman638@gmail.com">Email</a><a href="https://www.linkedin.com/in/johnlorenchapman/">LinkedIn ↗</a><a href="https://github.com/JohnLorenC">GitHub ↗</a></div></footer>
 <dialog aria-label="Full-size photograph"><div class="dialog-bar"><span id="photo-name"></span><button type="button">Close ×</button></div><img alt="" id="full-photo"></dialog>
@@ -60,5 +90,6 @@ dialog{border:0;padding:0;max-width:min(94vw,1150px);max-height:94vh;border-radi
   dialog.addEventListener('close',()=>{enlarged.removeAttribute('src');if(trigger)trigger.focus()});
 })();
 </script>
+<script src="comparison.js" defer></script>
 </body>
 </html>
