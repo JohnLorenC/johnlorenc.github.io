@@ -54,6 +54,10 @@ footer{max-width:var(--max);margin:auto;padding:24px 30px 34px;border-top:1px so
 .contact-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.contact-links>a:first-child{font-weight:650;color:var(--green);overflow-wrap:anywhere}
 .hero-portrait{margin:0;width:100%;max-width:285px;aspect-ratio:1;justify-self:center;overflow:hidden;border-radius:10px;border:1px solid rgba(223,236,225,.38);box-shadow:0 10px 28px #0d202788}.hero-portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transform:scale(1.015)}
 @media(max-width:740px){.hero-portrait{max-width:220px;justify-self:start;margin-top:2px}}
+.podcast{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px;align-items:center;padding-top:26px;border-top:1px solid #cbd9cf}
+.podcast-copy{min-width:0}.podcast h4{font-size:21px;line-height:1.25;letter-spacing:-.025em;margin:7px 0 12px}.podcast .podcast-meta{font-size:13px;color:var(--muted);margin:0}.podcast .category{display:block}
+.podcast-media{margin:0;min-width:0}.podcast-media video{display:block;width:100%;aspect-ratio:16/9;background:var(--navy);border:1px solid #cbd9cf;border-radius:7px}
+@media(max-width:740px){.podcast{grid-template-columns:1fr;gap:16px;padding-top:20px}.podcast-media{grid-row:2}}
 </style>
 </head>
 <body>
@@ -67,7 +71,22 @@ footer{max-width:var(--max);margin:auto;padding:24px 30px 34px;border-top:1px so
 <section id="work" class="section">
 <div class="section-heading"><h2>Selected projects</h2><p>Personal and academic work exploring data analysis, visualization, and AI-assisted development.</p></div>
 <div class="projects">
-<article class="project featured"><div><span class="category">Application development</span><h3>To My Future Self</h3><p>A local goal-planning application for breaking long-term goals into smaller steps, visualizing progress, and recording milestones. Developed with assistance from Codex.</p><ul class="tags" aria-label="Project topics"><li>Goal visualization</li><li>Desktop &amp; web</li><li>AI-assisted development</li></ul><a class="project-link" href="https://github.com/JohnLorenC/To-My-Future-Self">View project on GitHub</a></div><div class="app-art"><img src="https://raw.githubusercontent.com/JohnLorenC/To-My-Future-Self/main/app/logo.png" alt="To My Future Self sprout logo" width="110" height="110"></div></article>
+<article class="project featured"><div><span class="category">Application development</span><h3>To My Future Self</h3><p>A local goal-planning application for breaking long-term goals into smaller steps, visualizing progress, and recording milestones. Developed with assistance from Codex.</p><ul class="tags" aria-label="Project topics"><li>Goal visualization</li><li>Desktop &amp; web</li><li>AI-assisted development</li></ul><a class="project-link" href="https://github.com/JohnLorenC/To-My-Future-Self">View project on GitHub</a></div><div class="app-art"><img src="https://raw.githubusercontent.com/JohnLorenC/To-My-Future-Self/main/app/logo.png" alt="To My Future Self sprout logo" width="110" height="110"></div>
+<section class="podcast" id="jon-podcast" aria-labelledby="podcast-title">
+<div class="podcast-copy">
+<span class="category">Behind the project</span>
+<h4 id="podcast-title">J.O.N Podcast — On AI Change Leadership</h4>
+<p>A short podcast reflection on developing To My Future Self for my Applied AI &amp; Innovation coursework at UCSB. It explores the motivation behind the project: making personal goals more tangible and breaking long-term plans into manageable steps.</p>
+<p class="podcast-meta">3 minutes · 1080p · Project reflection</p>
+</div>
+<figure class="podcast-media">
+<video controls preload="none" playsinline poster="media/jon-podcast-poster.png" aria-label="J.O.N Podcast: On AI Change Leadership">
+<source src="media/jon-podcast.mp4" type="video/mp4">
+Your browser does not support embedded video. <a href="media/jon-podcast.mp4">Download the podcast (MP4)</a>.
+</video>
+</figure>
+</section>
+</article>
 <article class="project"><span class="category">Statistical analysis</span><h3>Climate Change Analysis</h3><p>An R-based study of greenhouse gas emissions using exploratory analysis, multiple linear regression, visualizations, and regression diagnostics.</p><ul class="tags" aria-label="Project topics"><li>R</li><li>ggplot2</li><li>Regression</li></ul><a class="project-link" href="https://github.com/JohnLorenC/Climate-Change-Analysis">View project on GitHub</a></article>
 <article class="project"><span class="category">Data visualization</span><h3>Housing &amp; Demographics in U.S. Metro Areas</h3><p>An analysis of income, poverty, household composition, and geographic variation using 2024 Census Bureau CPS ASEC data, including missing-data and imputation considerations.</p><ul class="tags" aria-label="Project topics"><li>R</li><li>Geographic analysis</li><li>Census data</li></ul><a class="project-link" href="https://github.com/JohnLorenC/housing-demographics-us-metro-areas">View project on GitHub</a></article>
 </div></section>
