@@ -52,6 +52,8 @@ footer{max-width:var(--max);margin:auto;padding:24px 30px 34px;border-top:1px so
 @media(max-width:740px){header{padding:18px 19px;align-items:flex-start;flex-direction:column;gap:12px}nav{gap:17px;row-gap:7px}main{padding:0 19px 48px}.hero{grid-template-columns:1fr;min-height:unset;padding:30px 25px;gap:26px}.hero-aside{border-left:0;border-top:1px solid #6b8278;padding:19px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:13px}.hero-aside>div+div{margin:0}.hero-aside strong{font-size:14px}.hero-aside p{font-size:10px}.section{padding-top:44px}.section-heading{align-items:flex-start;flex-direction:column;gap:7px}.projects,.creative,.about-grid{grid-template-columns:1fr;gap:16px}.project{padding:21px}.project.featured{grid-template-columns:1fr;gap:16px}.app-art{height:108px;grid-row:1}.app-art img{width:74px;height:74px}.education{border-top:1px solid var(--line);border-left:0;padding:20px 0 0}footer{padding:20px 19px;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .contact-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.contact-links>a:first-child{font-weight:650;color:var(--green);overflow-wrap:anywhere}
+.hero-portrait{margin:0;width:100%;max-width:285px;aspect-ratio:1;justify-self:center;overflow:hidden;border-radius:10px;border:1px solid rgba(223,236,225,.38);box-shadow:0 10px 28px #0d202788}.hero-portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transform:scale(1.015)}
+@media(max-width:740px){.hero-portrait{max-width:220px;justify-self:start;margin-top:2px}}
 </style>
 </head>
 <body>
@@ -60,7 +62,7 @@ footer{max-width:var(--max);margin:auto;padding:24px 30px 34px;border-top:1px so
 <main id="main">
 <section class="hero" aria-labelledby="intro-title">
 <div><p class="eyebrow">Data science · Applied AI · Digital creativity</p><h1 id="intro-title">Hi, I’m John.</h1><p class="hero-copy">I’m a Statistics and Data Science student at UC Santa Barbara. I enjoy exploring how data, artificial intelligence, and creative technology can help us understand the world and build meaningful experiences.</p><div class="links"><a class="btn btn-primary" href="#work">Explore my projects ↓</a><a class="btn btn-secondary" href="https://www.linkedin.com/in/johnlorenchapman/">LinkedIn ↗</a><a class="btn btn-secondary" href="mailto:jlchapman638@gmail.com">Email me</a></div></div>
-<div class="hero-aside"><div><p>Education</p><strong>UC Santa Barbara<br>Statistics &amp; Data Science</strong></div><div><p>Interests</p><strong>Applied AI, visualization, digital media</strong></div></div>
+<figure class="hero-portrait"><img src="John_grad.jpg" alt="Portrait of John Loren Chapman wearing a blue suit" width="560" height="560" fetchpriority="high"></figure>
 </section>
 <section id="work" class="section">
 <div class="section-heading"><h2>Selected projects</h2><p>Personal and academic work exploring data analysis, visualization, and AI-assisted development.</p></div>
