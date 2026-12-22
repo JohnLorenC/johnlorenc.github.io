@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Digital imaging and photography portfolio of John Loren Chapman.">
+<meta name="theme-color" content="#f6f4ef">
+<title>Digital Imaging | John Loren Chapman</title>
+<style>
+:root{color-scheme:light;--paper:#f6f4ef;--surface:#fffdfa;--ink:#1b252c;--muted:#5b656a;--line:#d8dcd6;--green:#24594e;--navy:#172c34;--max:1140px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:-.012em}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid #a0802d;outline-offset:5px;border-radius:4px}
+.skip{position:absolute;top:-200px;left:16px;z-index:10;padding:12px;background:white}.skip:focus{top:12px}
+header{max-width:var(--max);margin:auto;padding:24px 30px;display:flex;align-items:center;justify-content:space-between;gap:22px}.wordmark{font-size:14px;letter-spacing:.08em;font-weight:750}.wordmark span{color:var(--green)}nav{display:flex;flex-wrap:wrap;align-items:center;gap:24px;font-size:14px;font-weight:600;color:var(--muted)}nav a[aria-current]{color:var(--green);text-decoration:underline;text-underline-offset:5px}
+main{max-width:var(--max);margin:auto;padding:0 30px 64px}.intro{background:var(--navy);color:var(--surface);padding:clamp(30px,6vw,64px);border-radius:12px}.back{display:inline-block;color:#c2d7cc;font-weight:650;font-size:13px;margin:0 0 28px}h1,h2,h3,p{margin-top:0}h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.045em}h1{font-size:clamp(44px,7vw,77px);letter-spacing:-.045em;line-height:1.04;margin:0 0 18px}.intro p{max-width:680px;font-size:clamp(16px,2vw,19px);color:#dce6e1;margin:0}
+section{scroll-margin-top:24px}.work-section{padding-top:50px}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:22px}h2{font-size:clamp(31px,4vw,43px);line-height:1.13;margin:0}.section-head p{font-size:14px;color:var(--muted);margin:0}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.gallery.coastal{grid-template-columns:minmax(0,3.05fr) minmax(0,1fr);align-items:start}
+.photo{margin:0;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden}.photo[hidden],.work-section[hidden],.empty[hidden]{display:none!important}.photo a{display:block;position:relative;line-height:0;background:#e2ded6;overflow:hidden}.photo img{width:100%;height:auto;display:block;transition:filter .2s ease}.photo a:hover img{filter:brightness(.92)}.photo a:focus-visible{outline-offset:-5px}.photo figcaption{padding:18px 20px 20px}.photo h3{font-size:20px;line-height:1.2;margin:0 0 8px;letter-spacing:-.035em}.photo p{margin:0;color:var(--muted);font-size:14px;line-height:1.55}.photo-type{display:block;color:var(--green);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:9px}.portrait img{aspect-ratio:3/4;object-fit:contain}.coast-wide img{aspect-ratio:1536/819;object-fit:contain}.coast-tall img{aspect-ratio:931/1536;object-fit:contain}
+.empty{margin:34px 0 0;padding:24px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--muted)}.editing{margin-top:50px;padding:24px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:.65fr 1fr;gap:24px}.editing h2{font-size:29px}.editing p{margin:0;color:var(--muted);font-size:15px;max-width:620px}
+footer{max-width:var(--max);margin:auto;padding:24px 30px 34px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:14px;color:var(--muted)}.contact-links{display:flex;gap:18px;flex-wrap:wrap}.contact-links a{font-weight:650;color:var(--green);overflow-wrap:anywhere}
+dialog{border:0;padding:0;max-width:min(94vw,1150px);max-height:94vh;border-radius:10px;background:var(--navy);color:white;overflow:auto}dialog::backdrop{background:rgba(10,20,25,.88)}dialog img{max-width:100%;max-height:81vh;display:block;margin:auto;object-fit:contain}dialog .dialog-bar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 16px}dialog button{background:transparent;color:white;border:1px solid #789088;padding:6px 12px;border-radius:5px;font:inherit;cursor:pointer}
+@media(max-width:740px){header{padding:18px 19px;align-items:flex-start;flex-direction:column;gap:12px}nav{gap:17px;row-gap:7px}main{padding:0 19px 48px}.intro{padding:32px 25px}.section-head{align-items:flex-start;flex-direction:column;gap:5px}.work-section{padding-top:36px}.gallery,.gallery.coastal,.editing{grid-template-columns:1fr;gap:16px}.photo figcaption{padding:16px}.editing{margin-top:36px}footer{padding:20px 19px;flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.photo img{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="wordmark" href="./">JOHN LOREN <span>CHAPMAN</span></a><nav aria-label="Main navigation"><a href="./#work">Projects</a><a href="imaging.html" aria-current="page">Digital imaging</a><a href="./#about">About</a><a href="./#contact">Contact</a><a href="https://github.com/JohnLorenC">GitHub ↗</a></nav></header>
+<main id="main">
+<section class="intro" aria-labelledby="intro-title"><a class="back" href="./#creative">← Back to portfolio</a><h1 id="intro-title">Digital imaging</h1><p>Personal work exploring photography, composition, color, lighting, and visual storytelling.</p></section>
+<p id="empty" class="empty" role="status">My photo collection is being added.</p>
+<section class="work-section" hidden aria-labelledby="details-title"><div class="section-head"><h2 id="details-title">Everyday details</h2><p>Portraits &amp; still life</p></div>
+<div class="gallery">
+<figure class="photo portrait" hidden><a href="IMG_6730.jpeg" aria-label="Enlarge Kona portrait"><img src="IMG_6730.jpeg" width="1152" height="1536" alt="Close-up portrait of a white dog with soft fur and warm indoor lighting"></a><figcaption><span class="photo-type">Pet portrait</span><h3>Kona</h3><p>A close-up study of fine fur texture, soft light, and shallow depth of field.</p></figcaption></figure>
+<figure class="photo portrait" hidden><a href="IMG_6103.jpeg" aria-label="Enlarge ceramic still life"><img src="IMG_6103.jpeg" width="1152" height="1536" alt="Red ceramic mug with a geometric gold design on a patterned desk mat"></a><figcaption><span class="photo-type">Still life</span><h3>Ceramic study</h3><p>An exploration of material, reflected light, and geometric detail in an everyday object.</p></figcaption></figure>
+</div></section>
+<section class="work-section" hidden aria-labelledby="coast-title"><div class="section-head"><h2 id="coast-title">Coastal studies</h2><p>Environmental portraits</p></div>
+<div class="gallery coastal">
+<figure class="photo coast-wide" hidden><a href="FG001%2000_31.335.webp" aria-label="Enlarge coastal portrait"><img src="FG001%2000_31.335.webp" width="1536" height="819" alt="Seated figure near a chain-link fence overlooking the blue ocean"></a><figcaption><span class="photo-type">Environmental portrait</span><h3>By the coast</h3><p>A wide composition using the shoreline, negative space, and the contrast between warm sand and cool blue water.</p></figcaption></figure>
+<figure class="photo coast-tall" hidden><a href="IMG_9070.webp" aria-label="Enlarge action portrait"><img src="IMG_9070.webp" width="931" height="1536" alt="Figure in a dynamic pose against the ocean and blue sky"></a><figcaption><span class="photo-type">Action portrait</span><h3>In motion</h3><p>Form, silhouette, and directional shadows in a dynamic coastal composition.</p></figcaption></figure>
+</div></section>
+<section class="editing" id="editing"><h2>Image editing studies</h2><p>Before-and-after projects will document my retouching, color grading, compositing, and visual editing process as I develop the collection.</p></section>
+</main>
+<footer><span>© 2026 John Loren Chapman</span><div class="contact-links"><a href="mailto:jlchapman638@gmail.com">Email</a><a href="https://www.linkedin.com/in/johnlorenchapman/">LinkedIn ↗</a><a href="https://github.com/JohnLorenC">GitHub ↗</a></div></footer>
+<dialog aria-label="Full-size photograph"><div class="dialog-bar"><span id="photo-name"></span><button type="button">Close ×</button></div><img alt="" id="full-photo"></dialog>
+<script>
+(function(){
+  const cards=Array.from(document.querySelectorAll('.photo'));
+  const empty=document.getElementById('empty');
+  const dialog=document.querySelector('dialog');
+  const enlarged=document.getElementById('full-photo');
+  const label=document.getElementById('photo-name');
+  let trigger=null;
+  cards.forEach(card=>{
+    const img=card.querySelector('img'), link=card.querySelector('a');
+    const reveal=()=>{if(!img.naturalWidth)return;card.hidden=false;card.closest('.work-section').hidden=false;empty.hidden=true};
+    img.addEventListener('load',reveal);if(img.complete&&img.naturalWidth)reveal();
+    link.addEventListener('click',e=>{if(!dialog.showModal||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();trigger=link;enlarged.src=link.href;enlarged.alt=img.alt;label.textContent=card.querySelector('h3').textContent;dialog.showModal()});
+  });
+  dialog.querySelector('button').addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+  dialog.addEventListener('close',()=>{enlarged.removeAttribute('src');if(trigger)trigger.focus()});
+})();
+</script>
+</body>
+</html>
