@@ -58,6 +58,13 @@ footer{max-width:var(--max);margin:auto;padding:24px 30px 34px;border-top:1px so
 .podcast-copy{min-width:0}.podcast h4{font-size:21px;line-height:1.25;letter-spacing:-.025em;margin:7px 0 12px}.podcast .podcast-meta{font-size:13px;color:var(--muted);margin:0}.podcast .category{display:block}
 .podcast-media{margin:0;min-width:0}.podcast-media video{display:block;width:100%;aspect-ratio:16/9;background:var(--navy);border:1px solid #cbd9cf;border-radius:7px}
 @media(max-width:740px){.podcast{grid-template-columns:1fr;gap:16px;padding-top:20px}.podcast-media{grid-row:2}}
+.transcript{grid-column:1/-1;border:1px solid #cbd9cf;border-radius:7px;background:rgba(255,255,255,.46);padding:0 17px}
+.transcript summary{font-weight:700;color:var(--green);cursor:pointer;padding:13px 0;font-size:14px;line-height:1.4}
+.transcript summary:focus-visible{outline:3px solid #a0802d;outline-offset:3px;border-radius:3px}
+.transcript[open] summary{border-bottom:1px solid #cbd9cf}
+.transcript-body{padding:16px 0 3px;max-width:76ch}
+.transcript-body p{margin:0 0 14px;max-width:none;color:var(--ink);font-size:15px;line-height:1.75}
+.transcript-body .transcript-note{color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
@@ -75,16 +82,32 @@ footer{max-width:var(--max);margin:auto;padding:24px 30px 34px;border-top:1px so
 <section class="podcast" id="jon-podcast" aria-labelledby="podcast-title">
 <div class="podcast-copy">
 <span class="category">Behind the project</span>
-<h4 id="podcast-title">J.O.N Podcast — On AI Change Leadership</h4>
-<p>A short podcast reflection on developing To My Future Self for my Applied AI &amp; Innovation coursework at UCSB. It explores the motivation behind the project: making personal goals more tangible and breaking long-term plans into manageable steps.</p>
-<p class="podcast-meta">3 minutes · 1080p · Project reflection</p>
+<h4 id="podcast-title">J.O.N Podcast — To My Future Self</h4>
+<p>My final “Pitch Me Your WHY” reflection for UCSB's Applied AI &amp; Innovation coursework. I discuss how the transition from college inspired me to build a personal goal-planning tool, and why human judgment, self-awareness, and thoughtful use of AI matter in its development.</p>
+<p class="podcast-meta">3:53 · 1080p · Final project reflection</p>
 </div>
 <figure class="podcast-media">
-<video controls preload="none" playsinline poster="media/jon-podcast-poster.png" aria-label="J.O.N Podcast: On AI Change Leadership">
-<source src="media/jon-podcast.mp4" type="video/mp4">
-Your browser does not support embedded video. <a href="media/jon-podcast.mp4">Download the podcast (MP4)</a>.
+<video controls preload="none" playsinline poster="media/to-my-future-self-pitch-poster.png" aria-label="J.O.N Podcast special episode: To My Future Self" aria-describedby="pitch-transcript-heading">
+<source src="media/to-my-future-self-pitch.mp4" type="video/mp4">
+Your browser does not support embedded video. <a href="media/to-my-future-self-pitch.mp4">Download the pitch (MP4)</a>.
 </video>
 </figure>
+<details class="transcript">
+<summary id="pitch-transcript-heading">Read the episode transcript</summary>
+<div class="transcript-body">
+<p class="transcript-note">Provided transcript, lightly formatted for readability.</p>
+<p>Hello listeners, this is John from the J.O.N Podcast and today I want to talk about the development of a personal project I've been working on. As I get closer to my graduation, I've started to think more about what my next chapters of my life will look like. For most of my life, I've had a relatively structured path to follow. I went to community college, transferred to UCSB, and I'm now getting close to receiving my degree in Stats and Data Science. Of course there was a lot more to it than that, but generally there's always another class to take, another assignment to complete, or just another milestone to reach.</p>
+<p>So I realized that the path ahead isn't as clearly defined as it used to be. I have goals, interests and things I want to accomplish, and what I sometimes struggle with is figuring out the smaller steps needed to achieve them. And even when I'm making progress, it's not always easy to see how far I've come.</p>
+<p>That is my why, my reason for a long-term personal project called To My Future Self. For now, it is still in its prototyping stage, but does what I need it to do. I want to create a visual roadmap of my life where I can break down my larger ambitions into smaller ones. See how they connect.</p>
+<p>Of course I've looked into existing goal-planning applications, but I wanted something more project-based I can build and use for myself in the long run. Something I could call my own, where I can add, remove or change anything whenever I wanted. It wouldn't be restricted to some other company or developer's app. So rather than adapting my life to an existing app, why not create one that adapts to my life?</p>
+<p>Know for a fact AI alone cannot determine what makes this application meaningful. We've been told many times already it requires self-awareness, emotional intelligence and human judgment. Most importantly, I need to understand what motivates me, what I struggle with, and what I genuinely consider meaningful progress.</p>
+<p>Although I'm initially building this app for myself, I'd like to learn from friends, classmates and mentors who have experienced similar times of just uncertainty. Networking, I guess you could say.</p>
+<p>To end off on a good note here and just what I've learned from this class we know leadership in a world with AI isn't necessarily about knowing how to do everything yourself. It's about having a vision and communicating it effectively, making thoughtful decisions and being willing to experiment in a doubt.</p>
+<p>Seeing that this is already a long-term project six months from now, I hope I can look back at this project and see more than just an app I created with AI. I hope I can see the goals I've accomplished, the things I've learned, and just evidence of the progress I've made.</p>
+<p>I put it up on my GitHub to track its development, but I also hope that it becomes the beginning of something bigger. I like being able to imagine being able to create your own digital tools whenever you encounter a problem in your life now, rather than just searching for something that only partially meets your needs. I just think AI makes that possibility increasingly accessible.</p>
+<p>And so to my future self, this is where I'm starting. Sam.</p>
+</div>
+</details>
 </section>
 </article>
 <article class="project"><span class="category">Statistical analysis</span><h3>Climate Change Analysis</h3><p>An R-based study of greenhouse gas emissions using exploratory analysis, multiple linear regression, visualizations, and regression diagnostics.</p><ul class="tags" aria-label="Project topics"><li>R</li><li>ggplot2</li><li>Regression</li></ul><a class="project-link" href="https://github.com/JohnLorenC/Climate-Change-Analysis">View project on GitHub</a></article>
