@@ -24,9 +24,11 @@ dialog{border:0;padding:0;max-width:min(94vw,1150px);max-height:94vh;border-radi
 @media(max-width:740px){.retouch-pair{grid-template-columns:1fr;gap:12px}}
 .banner-video{display:block;width:100%;height:auto;aspect-ratio:3/1;background:#171a1a;border:1px solid var(--line);border-radius:8px}
 .banner-credit{margin:10px 0 0;color:var(--muted);font-size:13px}
-.photoshoot-gallery{grid-template-columns:minmax(0,.6061fr) minmax(0,.5625fr) minmax(0,.7235fr);gap:16px;align-items:start}
+.photoshoot-gallery{grid-template-columns:minmax(0,.6061fr) minmax(0,.5625fr) minmax(0,.7235fr);gap:16px;align-items:stretch}
 .photoshoot-gallery .photoshoot-lead{grid-column:1/-1}
 .photoshoot-gallery img{width:100%;height:auto;display:block}
+.photoshoot-gallery .photo{display:flex;flex-direction:column}
+.photoshoot-gallery figcaption{flex:1}
 @media(max-width:740px){.photoshoot-gallery{grid-template-columns:1fr;gap:12px}}
 </style>
 </head>
@@ -102,15 +104,19 @@ dialog{border:0;padding:0;max-width:min(94vw,1150px);max-height:94vh;border-radi
   <div class="gallery photoshoot-gallery">
     <figure class="photo photoshoot-lead">
       <a href="coastal-portrait.jpg" aria-label="Enlarge wide coastal portrait"><img src="coastal-portrait.jpg" width="1800" height="959" loading="lazy" decoding="async" alt="Wide portrait of a seated figure near a chain-link fence overlooking the blue ocean"></a>
+      <figcaption><h3>By the coast</h3><p>Off-center framing gives the subject space to look out over the ocean, while the warm sand contrasts with the cool water.</p></figcaption>
     </figure>
     <figure class="photo">
       <a href="coastal-action.jpg" aria-label="Enlarge action portrait"><img src="coastal-action.jpg" width="1091" height="1800" loading="lazy" decoding="async" alt="Figure in a dynamic pose against the ocean and blue sky"></a>
+      <figcaption><h3>In motion</h3><p>A dynamic pose, diagonal lines and a defined cast shadow create a sense of movement within a still frame.</p></figcaption>
     </figure>
     <figure class="photo">
       <a href="media/cinematic-fence-portrait.jpg" aria-label="Enlarge angled fence portrait"><img src="media/cinematic-fence-portrait.jpg" width="2160" height="3840" loading="lazy" decoding="async" alt="Seated figure near a chain-link fence with a diagonal horizon and a wide expanse of teal sky"></a>
+      <figcaption><h3>Angled perspective</h3><p>The Dutch angle and fence geometry create visual tension, while open sky provides negative space that emphasizes the seated figure.</p></figcaption>
     </figure>
     <figure class="photo">
       <a href="media/cinematic-standing-portrait.jpg" aria-label="Enlarge standing portrait"><img src="media/cinematic-standing-portrait.jpg" width="1800" height="2488" loading="lazy" decoding="async" alt="Standing figure in a light UCSB shirt against the blue-green ocean with directional sunlight"></a>
+      <figcaption><h3>Subject presence</h3><p>A low camera angle gives the subject a strong presence, while directional sunlight and a cool-toned backdrop accentuate the silhouette.</p></figcaption>
     </figure>
   </div>
 </section>
