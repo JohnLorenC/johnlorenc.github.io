@@ -24,6 +24,10 @@ dialog{border:0;padding:0;max-width:min(94vw,1150px);max-height:94vh;border-radi
 @media(max-width:740px){.retouch-pair{grid-template-columns:1fr;gap:12px}}
 .banner-video{display:block;width:100%;height:auto;aspect-ratio:3/1;background:#171a1a;border:1px solid var(--line);border-radius:8px}
 .banner-credit{margin:10px 0 0;color:var(--muted);font-size:13px}
+.photoshoot-gallery{grid-template-columns:minmax(0,.6061fr) minmax(0,.5625fr) minmax(0,.7235fr);gap:16px;align-items:start}
+.photoshoot-gallery .photoshoot-lead{grid-column:1/-1}
+.photoshoot-gallery img{width:100%;height:auto;display:block}
+@media(max-width:740px){.photoshoot-gallery{grid-template-columns:1fr;gap:12px}}
 </style>
 </head>
 <body>
@@ -92,11 +96,24 @@ dialog{border:0;padding:0;max-width:min(94vw,1150px);max-height:94vh;border-radi
 <figure class="photo portrait" hidden><a href="pet-portrait.jpg" aria-label="Enlarge pet portrait"><img src="pet-portrait.jpg" width="1350" height="1800" alt="Close-up portrait of a white dog with soft fur and warm indoor lighting"></a><figcaption><span class="photo-type">Pet portrait</span><h3>Soft light</h3><p>A close-up study of fine fur texture, soft light, and shallow depth of field.</p></figcaption></figure>
 <figure class="photo portrait" hidden><a href="ceramic-study.jpg" aria-label="Enlarge ceramic still life"><img src="ceramic-study.jpg" width="1350" height="1800" alt="Red ceramic mug with a geometric gold design on a patterned desk mat"></a><figcaption><span class="photo-type">Still life</span><h3>Ceramic study</h3><p>An exploration of material, reflected light, and geometric detail in an everyday object.</p></figcaption></figure>
 </div></section>
-<section class="work-section" hidden aria-labelledby="coast-title"><div class="section-head"><h2 id="coast-title">Coastal studies</h2><p>Environmental portraits</p></div>
-<div class="gallery coastal">
-<figure class="photo coast-wide" hidden><a href="coastal-portrait.jpg" aria-label="Enlarge coastal portrait"><img src="coastal-portrait.jpg" width="1800" height="959" alt="Seated figure near a chain-link fence overlooking the blue ocean"></a><figcaption><span class="photo-type">Environmental portrait</span><h3>By the coast</h3><p>A wide composition using the shoreline, negative space, and the contrast between warm sand and cool blue water.</p></figcaption></figure>
-<figure class="photo coast-tall" hidden><a href="coastal-action.jpg" aria-label="Enlarge action portrait"><img src="coastal-action.jpg" width="1091" height="1800" alt="Figure in a dynamic pose against the ocean and blue sky"></a><figcaption><span class="photo-type">Action portrait</span><h3>In motion</h3><p>Form, silhouette, and directional shadows in a dynamic coastal composition.</p></figcaption></figure>
-</div></section>
+<section class="work-section editing-project" id="cinematic-photoshoot" aria-labelledby="cinematic-title">
+  <div class="section-head"><h2 id="cinematic-title">Cinematic Photoshoot</h2><p>Portrait photography &amp; color grading</p></div>
+  <p class="project-summary">A photoshoot exploring cinematic tones, creative framing, and natural lighting.</p>
+  <div class="gallery photoshoot-gallery">
+    <figure class="photo photoshoot-lead">
+      <a href="coastal-portrait.jpg" aria-label="Enlarge wide coastal portrait"><img src="coastal-portrait.jpg" width="1800" height="959" loading="lazy" decoding="async" alt="Wide portrait of a seated figure near a chain-link fence overlooking the blue ocean"></a>
+    </figure>
+    <figure class="photo">
+      <a href="coastal-action.jpg" aria-label="Enlarge action portrait"><img src="coastal-action.jpg" width="1091" height="1800" loading="lazy" decoding="async" alt="Figure in a dynamic pose against the ocean and blue sky"></a>
+    </figure>
+    <figure class="photo">
+      <a href="media/cinematic-fence-portrait.jpg" aria-label="Enlarge angled fence portrait"><img src="media/cinematic-fence-portrait.jpg" width="2160" height="3840" loading="lazy" decoding="async" alt="Seated figure near a chain-link fence with a diagonal horizon and a wide expanse of teal sky"></a>
+    </figure>
+    <figure class="photo">
+      <a href="media/cinematic-standing-portrait.jpg" aria-label="Enlarge standing portrait"><img src="media/cinematic-standing-portrait.jpg" width="1800" height="2488" loading="lazy" decoding="async" alt="Standing figure in a light UCSB shirt against the blue-green ocean with directional sunlight"></a>
+    </figure>
+  </div>
+</section>
 </main>
 <footer><span>© 2026 John Loren Chapman</span><div class="contact-links"><a href="mailto:jlchapman638@gmail.com">Email</a><a href="https://www.linkedin.com/in/johnlorenchapman/">LinkedIn ↗</a><a href="https://github.com/JohnLorenC">GitHub ↗</a></div></footer>
 <dialog aria-label="Full-size photograph"><div class="dialog-bar"><span id="photo-name"></span><button type="button">Close ×</button></div><img alt="" id="full-photo"></dialog>
@@ -112,7 +129,7 @@ dialog{border:0;padding:0;max-width:min(94vw,1150px);max-height:94vh;border-radi
     const img=card.querySelector('img'), link=card.querySelector('a');
     const reveal=()=>{if(!img.naturalWidth)return;card.hidden=false;card.closest('.work-section').hidden=false;empty.hidden=true};
     img.addEventListener('load',reveal);if(img.complete&&img.naturalWidth)reveal();
-    link.addEventListener('click',e=>{if(!dialog.showModal||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();trigger=link;enlarged.src=link.href;enlarged.alt=img.alt;label.textContent=card.querySelector('h3').textContent;dialog.showModal()});
+    link.addEventListener('click',e=>{if(!dialog.showModal||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();trigger=link;enlarged.src=link.href;enlarged.alt=img.alt;label.textContent=card.querySelector('h3')?.textContent||card.closest('.work-section').querySelector('h2')?.textContent||img.alt;dialog.showModal()});
   });
   dialog.querySelector('button').addEventListener('click',()=>dialog.close());
   dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
