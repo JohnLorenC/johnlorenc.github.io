@@ -20,6 +20,8 @@ footer{max-width:var(--max);margin:auto;padding:24px 30px 34px;border-top:1px so
 dialog{border:0;padding:0;max-width:min(94vw,1150px);max-height:94vh;border-radius:10px;background:var(--navy);color:white;overflow:auto}dialog::backdrop{background:rgba(10,20,25,.88)}dialog img{max-width:100%;max-height:81vh;display:block;margin:auto;object-fit:contain}dialog .dialog-bar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px 16px}dialog button{background:transparent;color:white;border:1px solid #789088;padding:6px 12px;border-radius:5px;font:inherit;cursor:pointer}
 @media(max-width:740px){header{padding:18px 19px;align-items:flex-start;flex-direction:column;gap:12px}nav{gap:17px;row-gap:7px}main{padding:0 19px 48px}.intro{padding:32px 25px}.section-head{align-items:flex-start;flex-direction:column;gap:5px}.work-section{padding-top:36px}.gallery,.gallery.coastal,.editing{grid-template-columns:1fr;gap:16px}.photo figcaption{padding:16px}.editing{margin-top:36px}footer{padding:20px 19px;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.photo img{transition:none}}
+.retouch-pair{gap:16px}.retouch-pair .photo figcaption{padding:12px 16px;border-bottom:1px solid var(--line)}.retouch-pair .photo h3{font-size:15px;letter-spacing:0;margin:0}.retouch-pair .photo img{aspect-ratio:4/3;object-fit:contain}.retouch-pair .photo a{background:var(--navy)}.retouch-workflow{margin:16px 0 0;color:var(--muted);font-size:14px;max-width:850px}.retouch-workflow strong{color:var(--ink)}
+@media(max-width:740px){.retouch-pair{grid-template-columns:1fr;gap:12px}}
 </style>
 </head>
 <body>
@@ -56,6 +58,21 @@ dialog{border:0;padding:0;max-width:min(94vw,1150px);max-height:94vh;border-radi
     </div>
   </div>
   <div class="compare-project-details"><p><strong>Workflow:</strong> Basic color correction, highlight control, selective HSL grading and matched 4K exports (3840 &times; 2160, H.264, 60 fps).</p><div class="compare-file-links"><a href="media/coastal-motion-original.mp4">Original 4K</a><a href="media/coastal-motion-graded.mp4">Graded 4K</a></div></div>
+</section>
+<section class="work-section editing-project" id="portrait-retouching" aria-labelledby="retouching-title">
+  <div class="section-head"><h2 id="retouching-title">Portrait Retouching</h2><p>PhotoCraft &middot; 4032 &times; 3024</p></div>
+  <p class="project-summary">I retouched an original portrait of my dog, Kona, to balance the natural sunlight, brighten the face and remove a distracting arm from the background while preserving fine fur detail.</p>
+  <div class="gallery retouch-pair">
+    <figure class="photo">
+      <figcaption><h3>Original</h3></figcaption>
+      <a href="media/kona-original.jpg" aria-label="Enlarge original portrait"><img src="media/kona-original.jpg" width="4032" height="3024" loading="lazy" decoding="async" alt="Original portrait of Kona resting in warm sunlight, with an arm visible in the upper-right background"></a>
+    </figure>
+    <figure class="photo">
+      <figcaption><h3>Retouched</h3></figcaption>
+      <a href="media/kona-retouched.jpg" aria-label="Enlarge retouched portrait"><img src="media/kona-retouched.jpg" width="4032" height="3024" loading="lazy" decoding="async" alt="Retouched portrait of Kona with balanced highlights, softer facial shadows and the distracting arm removed"></a>
+    </figure>
+  </div>
+  <p class="retouch-workflow"><strong>Workflow:</strong> RAW Develop color and tonal correction, masked Curves adjustments for selective dodge and burn, object removal, and background darkening.</p>
 </section>
 <p id="empty" class="empty" role="status">My photo collection is being added.</p>
 <section class="work-section" hidden aria-labelledby="details-title"><div class="section-head"><h2 id="details-title">Everyday details</h2><p>Portraits &amp; still life</p></div>
