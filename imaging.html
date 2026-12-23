@@ -22,13 +22,15 @@ dialog{border:0;padding:0;max-width:min(94vw,1150px);max-height:94vh;border-radi
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.photo img{transition:none}}
 .retouch-pair{gap:16px}.retouch-pair .photo figcaption{padding:12px 16px;border-bottom:1px solid var(--line)}.retouch-pair .photo h3{font-size:15px;letter-spacing:0;margin:0}.retouch-pair .photo img{aspect-ratio:4/3;object-fit:contain}.retouch-pair .photo a{background:var(--navy)}.retouch-workflow{margin:16px 0 0;color:var(--muted);font-size:14px;max-width:850px}.retouch-workflow strong{color:var(--ink)}
 @media(max-width:740px){.retouch-pair{grid-template-columns:1fr;gap:12px}}
+.banner-video{display:block;width:100%;height:auto;aspect-ratio:3/1;background:#171a1a;border:1px solid var(--line);border-radius:8px}
+.banner-credit{margin:10px 0 0;color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><a class="wordmark" href="./">JOHN LOREN <span>CHAPMAN</span></a><nav aria-label="Main navigation"><a href="./#work">Projects</a><a href="imaging.html" aria-current="page">Digital imaging</a><a href="./#about">About</a><a href="./#contact">Contact</a><a href="https://github.com/JohnLorenC">GitHub ↗</a></nav></header>
 <main id="main">
-<section class="intro" aria-labelledby="intro-title"><a class="back" href="./#creative">← Back to portfolio</a><h1 id="intro-title">Digital imaging</h1><p>Personal work exploring photography, composition, color, lighting, and visual storytelling.</p></section>
+<section class="intro" aria-labelledby="intro-title"><a class="back" href="./#creative">← Back to portfolio</a><h1 id="intro-title">Digital imaging</h1><p>Personal work exploring photography, motion graphics, composition, color, lighting, and visual storytelling.</p></section>
 <section class="work-section editing-project" id="editing" aria-labelledby="coastal-motion-title">
   <div class="section-head"><h2 id="coastal-motion-title">Coastal motion</h2><p>4K footage &middot; 60 fps &middot; FilmCraft</p></div>
   <p class="project-summary">A color grading study using my original coastal footage. I adjusted tonal balance and highlights, then selectively shifted the ocean and sky toward teal while retaining the warm texture of the rocks.</p>
@@ -73,6 +75,16 @@ dialog{border:0;padding:0;max-width:min(94vw,1150px);max-height:94vh;border-radi
     </figure>
   </div>
   <p class="retouch-workflow"><strong>Workflow:</strong> RAW Develop color and tonal correction, masked Curves adjustments for selective dodge and burn, object removal, and background darkening.</p>
+</section>
+<section class="work-section editing-project" id="motion-graphics" aria-labelledby="motion-graphics-title">
+  <div class="section-head"><h2 id="motion-graphics-title">Animated Profile Banner</h2><p>EffectCraft &middot; 1920 &times; 640 &middot; 14 seconds</p></div>
+  <p class="project-summary">I created an atmospheric fantasy-themed banner for my personal gaming profile, combining existing artwork with character animation, layered compositing, glow effects and typography.</p>
+  <video class="banner-video" controls muted loop playsinline preload="metadata" width="1920" height="640" aria-label="Animated 4everCursed profile banner">
+    <source src="media/animated-profile-banner.mp4" type="video/mp4">
+    Your browser does not support embedded video. <a href="media/animated-profile-banner.mp4">View the banner video.</a>
+  </video>
+  <p class="retouch-workflow"><strong>Workflow:</strong> Keyframe animation, layer compositing, visual effects, and typography. Original export: 1920 &times; 640, 12 fps.</p>
+  <p class="banner-credit">Artwork sourced from Steam (not my original illustration). Animation, compositing, and banner design by John Loren Chapman.</p>
 </section>
 <p id="empty" class="empty" role="status">My photo collection is being added.</p>
 <section class="work-section" hidden aria-labelledby="details-title"><div class="section-head"><h2 id="details-title">Everyday details</h2><p>Portraits &amp; still life</p></div>
